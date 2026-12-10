@@ -8,7 +8,8 @@ export function loadProgress() {
     if (!fs.existsSync(PROGRESS_FILE)) {
         return {
             nextIndex: 0,
-            completed: []
+            completed: [],
+            skipped: []
         };
     }
 

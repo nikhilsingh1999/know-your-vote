@@ -307,13 +307,13 @@ for (let index = 0; index < participants.length; index++) {
 
     // Already completed: never process again.
     if (completedIds.has(participantId)) {
-        continue;
-    }
+    continue;
+}
 
     // Only retry previously skipped network/429 failures.
-    if (!retryableIds.has(participantId)) {
-        continue;
-    }
+   if (!retryableIds.has(participantId)) {
+    continue;
+}
 
     console.log(`\nParticipant ${index + 1} of ${participants.length}`);
 
